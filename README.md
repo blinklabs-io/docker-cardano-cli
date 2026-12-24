@@ -17,8 +17,8 @@ from here.
 | Docker Hub | `blinklabs/cardano-cli` |
 
 Images are published for `linux/amd64` and `linux/arm64`. Tags include
-`latest`, the Cardano CLI version (for example `11.4.0.0`), and the version
-with a build suffix (for example `11.4.0.0-1`). Pin a version tag rather than
+`latest`, the Cardano CLI version (for example `12.0.0.0`), and the version
+with a build suffix (for example `12.0.0.0-1`). Pin a version tag rather than
 `latest` for anything you need to reproduce.
 
 The image is based on `debian:bookworm-slim`. Besides `cardano-cli` it
@@ -130,7 +130,7 @@ The first stage clones and compiles Cardano CLI, which takes a long time. The
 version is the `CLI_VERSION` build argument:
 
 ```bash
-docker build --build-arg CLI_VERSION=11.4.0.0 -t cardano-cli .
+docker build --build-arg CLI_VERSION=12.0.0.0 -t cardano-cli .
 ```
 
 The final image keeps only the compiled binaries, their libraries and the
